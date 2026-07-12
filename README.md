@@ -1,4 +1,4 @@
-# Face_on_turtlesim 🐢🎨
+# Face_on_turtlesim 
 
 A ROS2 package that takes an image, processes it to find its contours using OpenCV, and draws it on the Turtlesim canvas using a custom node with a Proportional (P) Controller.
 
@@ -71,7 +71,7 @@ Check out some examples of what this package can draw on Turtlesim:
 | :---: | :---: |
 | ![Scream Drawing](docs/images/scream_sample.jpg) | ![Portrait Drawing](docs/images/portrait_sample.jpg) |
 
-## 📸 What Kind of Photo Should I Use?
+## 📸 What Kind of Photo Should We Use?
 
 Currently, the image processing pipeline relies on standard Canny edge detection. To get the best results on Turtlesim, you should provide:
 - **Line Art or Sketches**: Pure black and white line drawings work flawlessly.
